@@ -1,4 +1,4 @@
-# 任务——Issue、PR、模式与审查（V3.4）
+# 任务——Issue、PR、模式与审查（V3.5）
 
 > [English](../../../workflows/TASKS.md) 为规范版本 | 简体中文译本
 
@@ -23,6 +23,7 @@ Architect 根据证据切换模式，不需要额外批准。
 
 ## 结果放在哪里（在算法项目中）
 - 数学：`docs/research/<algorithm>-tensorization.md`（[模板](../templates/TENSORIZATION_STUDY.md)）。
+- 算子研发：`docs/research/<topic>-kernel.md`（[模板](../templates/KERNEL_RESEARCH_STUDY.md)），或扩充已有数学笔记；有界 EXPLORE 可含自定义 kernel 探针（[流程](KERNEL_RESEARCH.md)）。
 - 工程：PR 和它的交接评论。不另写工程报告。
 - GPU 运行：`reports/<run-id>/summary.md` 加一个结果文件（[模板](../templates/EXPERIMENT_REPORT.md)），不超过[证据上限](../governance/SIMPLICITY_CONTRACT.md#3-证据git-就是完整性层)。
 
