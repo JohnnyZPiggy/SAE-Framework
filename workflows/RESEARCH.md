@@ -1,8 +1,10 @@
-# Research — Mathematics, Reuse and Learning (V3.4)
+# Research — Mathematics, Reuse and Learning (V3.5)
 
 > English normative | [简体中文](../i18n/zh-CN/workflows/RESEARCH.md)
 
 **Structure → equivalent tensor form → design → implementation → measured validation.** This is an evidence gate for *formal* claims, not a queue: reference code, tooling and `PROBE_ONLY` device checks may run alongside it, and a failed probe can reopen the mathematics.
+
+For original algorithm/kernel discovery from mathematical problems or AI/HPC technologies, see [Kernel Research](KERNEL_RESEARCH.md). It reuses R1–R3 rather than replacing ordinary PyTorch tensorization.
 
 ## R1 — Understand the problem (Mentor)
 Read the paper or reference algorithm: objective, dimensions, numerical contract, any existing code. Find the real operators: matvec/matmul, matrix-free `Ax`, contractions, batched independent instances, low-rank/sparse/Kronecker structure, JVP/VJP/HVP, reductions. Name the barriers too: sequential recurrences, data-dependent control flow, dynamic shapes, host syncs.

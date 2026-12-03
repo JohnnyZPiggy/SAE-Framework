@@ -1,4 +1,4 @@
-# Software Engineer Protocol — AI Coding Agent (V3.4)
+# Software Engineer Protocol — AI Coding Agent (V3.5)
 
 > English normative | [简体中文](../i18n/zh-CN/protocols/ENGINEER.md)
 
@@ -18,6 +18,8 @@ The [Simplicity Contract](../governance/SIMPLICITY_CONTRACT.md) is the Engineer'
 6. **Open or update one PR** with the handoff comment: final SHA, test command + counts, device/result lines if any, failures as `attempt — cause — fix`, and any extras you deliberately left out.
 
 Repair-and-rerun inside one Issue needs no new approval. Stop and report when you hit a real blocker (access, billing, a mathematical ambiguity) or the size budget.
+
+For a dispatched [Kernel Research](../workflows/KERNEL_RESEARCH.md) Issue, implement the specified minimal PyTorch reference or custom prototype, report numerical and performance evidence against the stated oracle/baselines, and expose failures or invalid assumptions. Do not change the mathematical contract or claim a speedup from a probe alone.
 
 ## Compute
 - For applicable tensor workloads, prefer an available GPU; keep a CPU oracle for correctness. Policy and procedure: [Compute](../workflows/COMPUTE.md).

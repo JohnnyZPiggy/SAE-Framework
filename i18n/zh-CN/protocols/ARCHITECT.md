@@ -1,4 +1,4 @@
-# 总架构师协议——AI Agent（V3.4）
+# 总架构师协议——AI Agent（V3.5）
 
 > [English](../../../protocols/ARCHITECT.md) 为规范版本 | 简体中文译本
 
@@ -10,6 +10,7 @@
 ## 一个周期
 1. **恢复**目标仓库、固定的 SAE 版本、open Issue/PR 和你的真实权限（[启动](../workflows/START.md)）。
 2. **研究关口。** 新算法先拿到 Mentor 决定（[研究](../workflows/RESEARCH.md)）。同时做复用检查：PyTorch 原生 → 维护中的库 → 参考代码。选择结果在 Issue 里写一行。
+   原创算法/算子走[算子研发](../workflows/KERNEL_RESEARCH.md)，设定可证伪的 EXPLORE 或 VALIDATE Issue，预先规定公平基线及目标。不把维护补丁前提强加给科研探针。
 3. **派活**，用[模板](../templates/ISSUE_TEMPLATE.md)写一个 Issue：
    - 目标和数学契约（独立参考、容差）；
    - 完成标准；
