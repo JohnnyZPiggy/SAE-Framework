@@ -2,9 +2,9 @@
 
 > [English](README.md)（规范版本）| 简体中文
 
-**Scientist–Architect–Engineer** 是一套以 GitHub 为中心、让一位人类和几个 AI Agent 协作开发数学 / PyTorch 科研软件的方法。两个同等重要的目标：**以低成本产出正确、可复现的软件**，以及**让 Scientist 更深入地理解**背后的数学、数值方法和硬件行为。
+**Scientist–Architect–Engineer** 是一套以 GitHub 为中心、让一位人类和几个 AI Agent 协作开发数学 / PyTorch 科研软件的方法。整合三个目标：**科学学习**（数学、数值与硬件）、**科学创新**（面向硬件的算法与算子）和**科学工程**（低成本产出正确、可复现的软件）。
 
-**当前版本：V3.4。** 核心规则是[简洁契约](i18n/zh-CN/governance/SIMPLICITY_CONTRACT.md)：*满足完成标准的最小改动，就是正确的改动。*
+**当前版本：V3.5。** 核心规则是[简洁契约](i18n/zh-CN/governance/SIMPLICITY_CONTRACT.md)：*满足完成标准的最小改动，就是正确的改动。*
 
 ## 角色
 
@@ -41,6 +41,16 @@ flowchart LR
 
 GitHub Issue 和 PR 是唯一的共享记录。不用 GitHub Actions；计算在 Engineer 本机和现有 Colab 权益上进行。
 
+## 三条互补路线
+
+| 路线 | 目标 |
+|---|---|
+| [PyTorch 化](i18n/zh-CN/workflows/RESEARCH.md) | 数学结构 → 等价张量 → 正确实现 |
+| [原创算子研发](i18n/zh-CN/workflows/KERNEL_RESEARCH.md) | 问题/技术双向发现 → 匹配 → 重构 → 自定义算子 → 证据 |
+| [性能补丁](i18n/zh-CN/workflows/PERFORMANCE.md) | 稳定功能 → profiler → compile → 小算子补丁 |
+
+三条路线共用角色及证据规则，不是强制串行阶段。三个跨项目索引支持科研：[数学算法](i18n/zh-CN/knowledge/MATHEMATICAL_ALGORITHMS.md)、[计算工艺](i18n/zh-CN/knowledge/COMPUTATIONAL_TECHNOLOGIES.md)、[数学原语](i18n/zh-CN/knowledge/MATHEMATICAL_PRIMITIVES.md)。只按需读取相关条目。
+
 ## 仓库地图
 
 | 路径 | 内容 |
@@ -49,6 +59,7 @@ GitHub Issue 和 PR 是唯一的共享记录。不用 GitHub Actions；计算在
 | governance/ | [简洁契约](i18n/zh-CN/governance/SIMPLICITY_CONTRACT.md) · [常设授权](i18n/zh-CN/governance/STANDING_AUTHORIZATION.md)（合并范围、安全、支出） |
 | protocols/ | 每个角色一页：[Scientist](i18n/zh-CN/protocols/SCIENTIST.md) · [Architect](i18n/zh-CN/protocols/ARCHITECT.md) · [Mentor](i18n/zh-CN/protocols/MENTOR.md) · [Engineer](i18n/zh-CN/protocols/ENGINEER.md) |
 | workflows/ | [启动](i18n/zh-CN/workflows/START.md)（新会话、项目采用）· [任务](i18n/zh-CN/workflows/TASKS.md)（Issue、PR、审查）· [研究](i18n/zh-CN/workflows/RESEARCH.md)（数学、复用、学习）· [计算](i18n/zh-CN/workflows/COMPUTE.md)（CPU/GPU 运行）· [性能补丁](i18n/zh-CN/workflows/PERFORMANCE.md)（`torch.compile` 之后的 Triton 补丁） |
+| [knowledge/](i18n/zh-CN/knowledge/) | 三个跨项目科研索引，按需阅读 |
 | templates/ | Issue、PR、研究笔记、运行摘要 |
 | [tools/compute/](tools/compute/README.zh-CN.md) | Colab 控制器：有界单 GPU 会话、实际设备观测、保证清理 |
 | [docs/figures/](docs/figures/) | 架构图（SVG + Mermaid 源文件） |

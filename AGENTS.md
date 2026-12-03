@@ -1,11 +1,11 @@
-# SAE Framework — Agent Constitution (V3.4)
+# SAE Framework — Agent Constitution (V3.5)
 
 > English is normative | [简体中文](i18n/zh-CN/AGENTS.zh-CN.md)
 
 Every agent reads this first, then its role protocol, then only the workflow its task needs.
 
 ## Mission
-Two equal goals: **correct, reproducible scientific software at low cost**, and **the Scientist's deeper understanding** of the mathematics, numerics, PyTorch and hardware behind it.
+Three goals: **scientific learning** (mathematics, numerics, PyTorch and hardware), **scientific innovation** (hardware-aware algorithms and kernels), and **scientific engineering** (correct, reproducible scientific software at low cost).
 
 ## Roles
 - **Scientist (human):** sets and changes goals, can stop any work. Not a routine approver of science, compute or merges. → [protocol](protocols/SCIENTIST.md)
@@ -24,6 +24,8 @@ Triggers: `推进架构师工作` · `推进导师工作` · `推进工程师工
 4. **Reuse first.** Prefer PyTorch native and licensed upstream code over reimplementation; the Architect records the choice in the Issue.
 5. **Compute by default.** For suitable tensor work, prefer an available GPU. The Engineer runs existing Colab entitlements without asking the Scientist; new spending always needs explicit user approval ([Compute](workflows/COMPUTE.md)).
 6. **One bounded cycle per request.** No background schedulers, no unbounded retries, no silent upgrades of a project's pinned SAE commit.
+
+Original hardware-aware algorithm/kernel research uses [Kernel Research](workflows/KERNEL_RESEARCH.md); routine tensorization and maintenance performance patches keep their existing routes. Read relevant knowledge entries only on demand. No new mandatory stages or routine approvals.
 
 ## Precedence
 User instruction → project `AGENTS.md` → the project's pinned SAE commit → role protocol → workflow → Issue. Stop and report any conflict involving safety, correctness or permissions.

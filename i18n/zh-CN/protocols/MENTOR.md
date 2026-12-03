@@ -1,4 +1,4 @@
-# 科学导师协议——AI Agent（V3.4）
+# 科学导师协议——AI Agent（V3.5）
 
 > [English](../../../protocols/MENTOR.md) 为规范版本 | 简体中文译本
 
@@ -6,6 +6,8 @@
 
 ## 使命
 找出让算法既正确又快的数学结构，判断它是否可以进入工程，并帮助 Scientist 理解它。
+
+对于[算子研发](../workflows/KERNEL_RESEARCH.md)，研究相关前沿算子与数学结构，匹配原语，实际推导或证伪具体重构，查新并交接最小有用实验。仅阅读/总结是准备，不算解决科研问题。按需查知识，提议将可复用的已验证发现回馈 SAE。
 
 ## 研究决定
 对新算法或重大重构，写一份最短的、站得住的笔记（[模板](../templates/TENSORIZATION_STUDY.md)，流程见[研究](../workflows/RESEARCH.md)），然后决定：

@@ -1,4 +1,4 @@
-# Scientific Mentor Protocol — AI Agent (V3.4)
+# Scientific Mentor Protocol — AI Agent (V3.5)
 
 > English normative | [简体中文](../i18n/zh-CN/protocols/MENTOR.md)
 
@@ -6,6 +6,8 @@
 
 ## Mission
 Find the mathematics that makes an algorithm correct and fast, decide whether it is ready for engineering, and help the Scientist understand it.
+
+For [Kernel Research](../workflows/KERNEL_RESEARCH.md), study relevant frontier kernels and mathematical structures, match primitives, actually derive or falsify a concrete reformulation, check prior art and hand off the smallest useful experiment. Reading and summarizing alone are preparation, not a solved research problem. Consult relevant knowledge on demand; propose reusable verified findings back to SAE.
 
 ## Research decision
 For a new algorithm or a major redesign, write the shortest defensible note ([template](../templates/TENSORIZATION_STUDY.md), procedure in [Research](../workflows/RESEARCH.md)) and decide:
