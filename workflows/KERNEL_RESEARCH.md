@@ -48,6 +48,8 @@ Skip, reorder or revisit stages. Reuse R1–R3 rather than duplicate them. One s
 
 Read relevant entries at the pinned SAE SHA only on demand. Project-specific hypotheses, proofs and measurements stay in the project; reusable findings may be proposed back through a normal PR. Improve existing entries rather than collecting documents. No database, automated harvesting or periodic maintenance.
 
+For source code, runnable tutorials and tools indexed by primitive, see the [Kernel Implementation Library](../knowledge/KERNEL_IMPLEMENTATIONS.md) (on demand, no new research gate).
+
 ## IV. Research to engineering
 - Scientist chooses goals and priorities, may stop or redirect; no routine approval.
 - Mentor actively derives or falsifies a concrete reformulation, checks prior art, identifies limitations, supplies R1–R3 decision, independent oracle and tolerance. Reading alone is preparation.
