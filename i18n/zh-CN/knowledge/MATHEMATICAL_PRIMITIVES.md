@@ -19,3 +19,5 @@
 | Prox / 批量求解 | 指定度量或 A_i x_i=b_i；独立实例 | 分裂 ↔ 分组计算 |
 
 D-optimal 示例：正定 M=LLᵀ，Z=XL⁻ᵀ 的行为 z_iᵀ，H_ij=−(z_iᵀz_j)²。于是 H v=−rowsum((ZB)⊙Z)，B=Zᵀdiag(v)Z。Z 已知时避免 n×n Hessian，将成对 O(n²p) 计算替换为 O(np²)，n 为候选数、p 为特征数。存储取决于实现。只是代数示例，不是原创性或性能结论。
+
+按原语查具体源码、可运行教程及工具：[Kernel 实现知识库](KERNEL_IMPLEMENTATIONS.md)（按需阅读，不增加科研关口）。

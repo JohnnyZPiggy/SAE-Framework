@@ -18,3 +18,5 @@
 | 分布式分块/归约 | 数据划分、部分状态合并 | 容量；通信成本 |
 
 见[原语](MATHEMATICAL_PRIMITIVES.md)与[算法](MATHEMATICAL_ALGORITHMS.md)。FlashSinkhorn 是 Attention 式 IO-aware 计算迁移到 Sinkhorn 的文献案例；GPU-BDRS 共享流式归约思想，不必然存在直接引用谱系。优先原始来源及上游源码。
+
+按原语查具体源码、可运行教程及工具：[Kernel 实现知识库](KERNEL_IMPLEMENTATIONS.md)（按需阅读，不增加科研关口）。

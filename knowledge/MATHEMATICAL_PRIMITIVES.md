@@ -19,3 +19,5 @@ Bridge [algorithms](MATHEMATICAL_ALGORITHMS.md) and [technologies](COMPUTATIONAL
 | Prox / batched solves | Stated metric, or A_i x_i=b_i; independent instances | Splitting ↔ grouped operations |
 
 D-optimal illustration: for SPD M=LLᵀ, Z=XL⁻ᵀ with rows z_iᵀ, H_ij=−(z_iᵀz_j)². Then H v=−rowsum((ZB)⊙Z), B=Zᵀdiag(v)Z. After Z is available, this avoids n×n Hessian and replaces pairwise O(n²p) work with O(np²) for n candidates and p features. Storage depends on implementation. Algebraic illustration, not a novelty or performance claim.
+
+For source code, runnable tutorials and tools indexed by primitive, see the [Kernel Implementation Library](KERNEL_IMPLEMENTATIONS.md) (on demand, no new research gate).

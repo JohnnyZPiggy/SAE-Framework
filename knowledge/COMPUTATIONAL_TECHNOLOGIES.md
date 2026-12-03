@@ -18,3 +18,5 @@ Starter map. Record source/version, primitive, invariant, hardware mechanism, ta
 | Distributed tiling/reduction | Partition data, merge partial states | Capacity; communication cost |
 
 See [primitives](MATHEMATICAL_PRIMITIVES.md) and [algorithms](MATHEMATICAL_ALGORITHMS.md). FlashSinkhorn is a literature example of attention-style IO-aware computation transferred to Sinkhorn; GPU-BDRS shares streamed reduction ideas, not necessarily direct citation lineage. Prefer primary sources and upstream code.
+
+For source code, runnable tutorials and tools indexed by primitive, see the [Kernel Implementation Library](KERNEL_IMPLEMENTATIONS.md) (on demand, no new research gate).
