@@ -1,5 +1,5 @@
-# SAE V3.4 project configuration. Replace placeholders; pin an exact framework SHA.
-sae_version: "3.4"
+# SAE V3.5 project configuration. Replace placeholders; pin an exact framework SHA.
+sae_version: "3.5"
 project:
   repository: "<OWNER>/<PROJECT>"
   package: "<PACKAGE_NAME>"
