@@ -1,8 +1,10 @@
-# 性能补丁——`torch.compile` 之后的 Triton（V3.4）
+# 性能补丁——`torch.compile` 之后的 Triton（V3.5）
 
 > [English](../../../workflows/PERFORMANCE.md) 为规范版本 | 简体中文译本
 
 适用于任何 PyTorch 项目的可选维护环节。它**只**加速 `torch.compile` 之后仍然慢的热点：手写一个小的 GPU kernel 作为**补丁**加进去，绝不重写。"没有收益"也是有效结果，同样要记录。
+
+探索性或原创硬件感知算法/算子走[算子研发](KERNEL_RESEARCH.md)，而非本维护关口。下列补丁规则与阈值不变。
 
 ## 何时启动
 三条同时满足：

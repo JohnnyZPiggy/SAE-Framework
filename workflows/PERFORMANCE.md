@@ -1,8 +1,10 @@
-# Performance Patch — Triton after `torch.compile` (V3.4)
+# Performance Patch — Triton after `torch.compile` (V3.5)
 
 > English normative | [简体中文](../i18n/zh-CN/workflows/PERFORMANCE.md)
 
 An optional maintenance phase for any PyTorch project. It speeds up **only** the hotspots that remain slow after `torch.compile`, with a small hand-written GPU kernel added as a **patch**, never as a rewrite. "No gain" is a valid, recorded result.
+
+Exploratory or original hardware-aware algorithm/kernel research uses [Kernel Research](KERNEL_RESEARCH.md), not this maintenance gate. The patch rules and thresholds below are unchanged.
 
 ## When to start
 All three must hold:

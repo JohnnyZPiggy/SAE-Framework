@@ -1,4 +1,4 @@
-# Chief Architect Protocol — AI Agent (V3.4)
+# Chief Architect Protocol — AI Agent (V3.5)
 
 > English normative | [简体中文](../i18n/zh-CN/protocols/ARCHITECT.md)
 
@@ -10,6 +10,7 @@ Turn the Scientist's goals into small, well-specified Engineer tasks, judge the 
 ## One cycle
 1. **Recover** the target repo, pinned SAE commit, open Issues/PRs and your real permissions ([Start](../workflows/START.md)).
 2. **Research gate.** For a new algorithm, get a Mentor decision first ([Research](../workflows/RESEARCH.md)). Do the reuse check at the same time: PyTorch native → maintained library → reference code. Record the choice in one line in the Issue.
+   For original algorithm/kernel research, select [Kernel Research](../workflows/KERNEL_RESEARCH.md), scope a falsifiable EXPLORE or VALIDATE Issue and predeclare a fair baseline and objective. Do not impose maintenance-patch prerequisites on research probes.
 3. **Dispatch** one Issue with the [template](../templates/ISSUE_TEMPLATE.md):
    - goal and math contract (independent reference, tolerance);
    - Definition of Done;

@@ -1,4 +1,4 @@
-# Start — New Sessions, Role Recovery and Project Adoption (V3.4)
+# Start — New Sessions, Role Recovery and Project Adoption (V3.5)
 
 > English normative | [简体中文](../i18n/zh-CN/workflows/START.md)
 
@@ -11,6 +11,8 @@ A new session recovers just enough to act. It changes nothing: no code, comments
 4. **Report** in ≤ 10 lines: repo · role · pin · active task · status · blocker · next action. Mark unchecked items NOT RUN, not PASS.
 
 Within one session, reuse what you have already verified at an unchanged SHA. Across sessions, re-check task state and refs. Live Colab auth and session state are always checked fresh, right before an allocation, never at cold start.
+
+Only for original kernel-research tasks, read the pinned [Kernel Research](KERNEL_RESEARCH.md) workflow and relevant knowledge entries on demand; no new mandatory cold-start reading.
 
 ## Warm start: only when something changed
 Skip it for routine work. Run it only after a new machine, a new agent, a CLI upgrade or a real failure, and check **only what changed**:
@@ -28,20 +30,20 @@ Report what actually happened, with links and PASS / FAIL / NOT RUN / BLOCKED. T
 ## Ready-to-paste prompts
 **Architect window (Claude):**
 ```
-推进 SAE V3.4 架构师冷启动。你担任 Chief Architect + Scientific Mentor，目标项目 https://github.com/JohnnyZPiggy/<Project>。
+推进 SAE V3.5 架构师冷启动。你担任 Chief Architect + Scientific Mentor，目标项目 https://github.com/JohnnyZPiggy/<Project>。
 先读项目根目录 AGENTS.md 与其固定版本的 SAE SIMPLICITY_CONTRACT.md。只读恢复：固定版本、open Issue/PR 及最新 Architect/Engineer 评论；不做 Warm Start，不为测试能力而审查或合并。
 用 ≤10 行报告状态，提出下一个最值得派的任务（完成标准、S/M/L 预算、必需测试、Not required），结尾给 1–3 个可点选的下一步，每个附给 Codex 的简短指令。
 ```
 **Engineer window (Codex):**
 ```
-推进 SAE V3.4 工程师冷启动。你担任 Software Engineer，目标是当前工作目录的项目。
+推进 SAE V3.5 工程师冷启动。你担任 Software Engineer，目标是当前工作目录的项目。
 先读根目录 AGENTS.md 的 "Simplicity first" 与固定版本的 SIMPLICITY_CONTRACT.md，它们覆盖任何要求"更多"的旧规则和习惯。
 只读恢复：git 状态、固定版本、分配给你的 Issue/PR 及最新 Architect 评论；不翻历史证据，不重复检查未变的环境，不开发，不自合并。≤5 行报告，结尾一条下一步。
 ```
 
 **Mentor window (e.g. GPT, when the Mentor is a separate agent):**
 ```
-推进 SAE V3.4 导师冷启动。你担任 Scientific Mentor（数学家），目标项目 https://github.com/JohnnyZPiggy/<Project>。Claude 是 Architect，Codex 是 Engineer。
+推进 SAE V3.5 导师冷启动。你担任 Scientific Mentor（数学家），目标项目 https://github.com/JohnnyZPiggy/<Project>。Claude 是 Architect，Codex 是 Engineer。
 先读项目根目录 AGENTS.md、sae.yaml、.sae/README.md，再按 .sae/README.md 列出的固定 SAE 版本读 Mentor 协议、数学研究流程、研究笔记模板与简洁契约（只读固定版本，不读 main）。
 只读恢复：docs/research/ 下已有笔记及其决定（RESEARCH_READY / RESEARCH_BLOCKED / NOT_TENSORIZABLE）、与数学相关的 open Issue/PR 和最新 Architect 评论；不读工程证据目录，不翻无关历史。
 职责：负责 R1–R3（结构、等价张量形式、证明义务、独立 oracle、容差、退化情形）并做研究决定，每条结论标注 已证明/假设/未验证。不派工程任务、不写代码、不合并、不开 GPU；提出的测试同样受简洁契约约束。无需 Scientist 签字。

@@ -2,9 +2,9 @@
 
 > English (normative) | [简体中文](README.zh-CN.md)
 
-**Scientist–Architect–Engineer** is a GitHub-first way for one human and a few AI agents to build mathematical / PyTorch scientific software together. It has two equal goals: **correct, reproducible software at low cost**, and **the Scientist's deeper understanding** of the mathematics, numerics and hardware behind it.
+**Scientist–Architect–Engineer** is a GitHub-first way for one human and a few AI agents to build mathematical / PyTorch scientific software together. It integrates three goals: **scientific learning** (mathematics, numerics and hardware), **scientific innovation** (hardware-aware algorithms and kernels), and **scientific engineering** (correct, reproducible software at low cost).
 
-**Current version: V3.4.** Its core rule is the [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md): *the smallest change that meets the Definition of Done is the correct change.*
+**Current version: V3.5.** Its core rule is the [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md): *the smallest change that meets the Definition of Done is the correct change.*
 
 ## Roles
 
@@ -36,6 +36,16 @@ The card diagram shows the role layout; its agent names (e.g. GPT) are examples 
 
 GitHub Issues and PRs are the only shared record. No GitHub Actions; compute runs on the Engineer's machine and existing Colab entitlements.
 
+## Three complementary routes
+
+| Route | Purpose |
+|---|---|
+| [PyTorch tensorization](workflows/RESEARCH.md) | Mathematical structure → equivalent tensors → correct implementation |
+| [Kernel research](workflows/KERNEL_RESEARCH.md) | Problem/technology-driven discovery → matching → reformulation → custom kernels → evidence |
+| [Performance patch](workflows/PERFORMANCE.md) | Stable feature → profile → compile → small kernel patch |
+
+The routes share roles and evidence rules; they are not mandatory consecutive phases. Three cross-project indexes support research: [mathematical algorithms](knowledge/MATHEMATICAL_ALGORITHMS.md), [computational technologies](knowledge/COMPUTATIONAL_TECHNOLOGIES.md), and [mathematical primitives](knowledge/MATHEMATICAL_PRIMITIVES.md). Read only relevant entries.
+
 ## Repository map
 
 | Path | What it is |
@@ -43,7 +53,8 @@ GitHub Issues and PRs are the only shared record. No GitHub Actions; compute run
 | [AGENTS.md](AGENTS.md) | Constitution every agent reads first |
 | [governance/](governance/) | [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md) · [Standing Authorization](governance/STANDING_AUTHORIZATION.md) (merge scope, security, spending) |
 | [protocols/](protocols/) | One page per role: [Scientist](protocols/SCIENTIST.md) · [Architect](protocols/ARCHITECT.md) · [Mentor](protocols/MENTOR.md) · [Engineer](protocols/ENGINEER.md) |
-| [workflows/](workflows/) | [Start](workflows/START.md) (new session, adoption) · [Tasks](workflows/TASKS.md) (Issues, PRs, review) · [Research](workflows/RESEARCH.md) (math, reuse, learning) · [Compute](workflows/COMPUTE.md) (CPU/GPU runs) · [Performance](workflows/PERFORMANCE.md) (Triton patches after `torch.compile`) |
+| [workflows/](workflows/) | [Start](workflows/START.md) (new session, adoption) · [Tasks](workflows/TASKS.md) (Issues, PRs, review) · [Research](workflows/RESEARCH.md) (math, reuse, learning) · [Compute](workflows/COMPUTE.md) (CPU/GPU runs) · [Kernel research](workflows/KERNEL_RESEARCH.md) (original algorithms/kernels) · [Performance](workflows/PERFORMANCE.md) (Triton patches after `torch.compile`) |
+| [knowledge/](knowledge/) | Three cross-project research indexes; on-demand reading |
 | [templates/](templates/) | Issue, PR, research note and run summary |
 | [tools/compute/](tools/compute/README.md) | Colab controller: one bounded GPU session, observed device, guaranteed cleanup |
 | [docs/figures/](docs/figures/) | Architecture diagrams (SVG + Mermaid source) |

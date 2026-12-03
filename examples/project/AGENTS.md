@@ -1,7 +1,7 @@
-# <PROJECT> — SAE V3.4 project entrypoint
+# <PROJECT> — SAE V3.5 project entrypoint
 
 SAE pin: `<40-CHARACTER-SAE-SHA>`. Configuration: [sae.yaml](sae.yaml). Pinned rules: [.sae/README.md](.sae/README.md).
-Read the [pinned constitution](https://github.com/JohnnyZPiggy/SAE-Framework/blob/<40-CHARACTER-SAE-SHA>/AGENTS.md) and your role protocol at that SHA. Never float to `main` or silently bump the pin.
+Read the [pinned constitution](https://github.com/JohnnyZPiggy/SAE-Framework/blob/<40-CHARACTER-SAE-SHA>/AGENTS.md) and your role protocol at that SHA. Never float to `main` or silently bump the pin. For an original kernel-research task, consult the pinned Kernel Research workflow through `.sae/README.md` only as needed.
 
 ## Simplicity first (Engineer: read before writing code)
 

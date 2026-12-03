@@ -3,6 +3,12 @@
 > Language: **English** | [简体中文](i18n/zh-CN/CHANGELOG.md)
 
 
+## V3.5 — Dual-driven kernel research (2026-12-03)
+
+- Add [Kernel Research](workflows/KERNEL_RESEARCH.md): problem/technology-driven matching, KR1–KR14 research questions, hardware-aware reformulation, prototypes, theory and measured evaluation. Research probes may precede stable feature merge; formal claims retain R1–R3 and the evidence rules.
+- Add the [study template](templates/KERNEL_RESEARCH_STUDY.md) and three on-demand [knowledge indexes](knowledge/).
+- Extend roles, entry points and bilingual documentation. Preserve the Simplicity Contract, standing authorization, ordinary tensorization, maintenance patch thresholds and compute policies. No new production code, roles or scheduler; downstream pins unchanged.
+
 ## V3.4 — Performance Patch phase (2026-11-03)
 
 - **New workflow [Performance](workflows/PERFORMANCE.md):** an optional milestone-end phase that adds small Triton kernels (CUDA C++ only with a named reason) for hotspots that a profile shows are still slow after `torch.compile`. The PyTorch path stays as oracle and fallback; Triton is an optional dependency; one op per patch with an unchanged signature.

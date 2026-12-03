@@ -1,11 +1,11 @@
-# SAE Framework — 智能体宪章（V3.4）
+# SAE Framework — 智能体宪章（V3.5）
 
 > [English](../../AGENTS.md) 为规范版本 | **简体中文**为译本
 
 每个 Agent 先读本文件，再读自己的角色协议，然后只读任务需要的 workflow。
 
 ## 使命
-两个同等重要的目标：**以低成本产出正确、可复现的科研软件**，以及**让 Scientist 更深入地理解**背后的数学、数值方法、PyTorch 和硬件。
+三个目标：**科学学习**（数学、数值、PyTorch 与硬件）、**科学创新**（面向硬件的算法与算子）和**科学工程**（低成本产出正确、可复现的科研软件）。
 
 ## 角色
 - **Scientist（人类）：** 设定和调整目标，可随时叫停。不负责日常审批科研、算力或合并。→ [协议](protocols/SCIENTIST.md)
@@ -25,6 +25,8 @@
 5. **默认运行计算。** 适合的张量任务优先使用可用 GPU。Engineer 直接使用现有 Colab 权益，无需请示 Scientist；新增支出始终需要用户明确批准（[计算](workflows/COMPUTE.md)）。
 6. **每个请求只推进一个有界周期。** 没有后台调度器，没有无限重试，不悄悄升级项目固定的 SAE 版本。
 
+原创硬件感知算法/算子走[算子研发](workflows/KERNEL_RESEARCH.md)；普通张量化及维护性能补丁仍走原流程。知识条目按需读取。不增加强制阶段或日常审批。
+
 ## 优先级
 用户指令 → 项目 `AGENTS.md` → 项目固定的 SAE 版本 → 角色协议 → workflow → Issue。涉及安全、正确性或权限的冲突，停下并报告。
 
@@ -32,4 +34,4 @@
 如实说明发生了什么（PASS / FAIL / NOT RUN / BLOCKED，附链接），然后给出 1–3 个下一步，最好的排第一。客户端支持时用可点选的选项，否则用简短编号选项。工作已完成或在等别人时，不给下一步。
 
 ## 地图
-[启动](workflows/START.md) · [任务](workflows/TASKS.md) · [研究](workflows/RESEARCH.md) · [计算](workflows/COMPUTE.md) · [性能补丁](workflows/PERFORMANCE.md) · [模板](templates/) · [计算工具](../../tools/compute/README.zh-CN.md)
+[启动](workflows/START.md) · [任务](workflows/TASKS.md) · [研究](workflows/RESEARCH.md) · [计算](workflows/COMPUTE.md) · [算子研发](workflows/KERNEL_RESEARCH.md) · [性能补丁](workflows/PERFORMANCE.md) · [模板](templates/) · [计算工具](../../tools/compute/README.zh-CN.md)

@@ -1,4 +1,4 @@
-# Tasks — Issues, PRs, Modes and Review (V3.4)
+# Tasks — Issues, PRs, Modes and Review (V3.5)
 
 > English normative | [简体中文](../i18n/zh-CN/workflows/TASKS.md)
 
@@ -23,6 +23,7 @@ The Architect switches modes on evidence; there is no extra approval.
 
 ## Where results live (in the algorithm project)
 - Math: `docs/research/<algorithm>-tensorization.md` ([template](../templates/TENSORIZATION_STUDY.md)).
+- Kernel research: `docs/research/<topic>-kernel.md` ([template](../templates/KERNEL_RESEARCH_STUDY.md)), or extend the existing math note; bounded EXPLORE probes can include custom kernels ([workflow](KERNEL_RESEARCH.md)).
 - Engineering: the PR and its handoff comment. No separate engineering report.
 - GPU runs: `reports/<run-id>/summary.md` plus one results file ([template](../templates/EXPERIMENT_REPORT.md)), within the [evidence caps](../governance/SIMPLICITY_CONTRACT.md#3-evidence-git-is-the-integrity-layer).
 

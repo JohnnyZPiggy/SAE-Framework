@@ -3,6 +3,12 @@
 > 语言：[English](../../CHANGELOG.md) | **简体中文**
 
 
+## V3.5——双向驱动算子研发（2026-12-03）
+
+- 新增[算子研发](workflows/KERNEL_RESEARCH.md)：问题/技术双向匹配、KR1–KR14 科研问题、硬件感知重构、原型、理论与实测验证。科研探针可在稳定功能合并前开展；正式结论保留 R1–R3 与证据规则。
+- 新增[研究模板](templates/KERNEL_RESEARCH_STUDY.md)与三个按需读取的[知识索引](knowledge/)。
+- 扩展角色、入口和双语文档。简洁契约、常设授权、普通张量化、维护补丁阈值及算力政策不变。不增加生产代码、角色或调度器；下游 pin 不变。
+
 ## V3.4 — 性能补丁环节（2026-11-03）
 
 - **新增 workflow [性能补丁](workflows/PERFORMANCE.md)：** 可选的里程碑末环节。对剖析显示在 `torch.compile` 之后仍然慢的热点，加小型 Triton kernel（只有写明原因时才用 CUDA C++）。PyTorch 路径保留作 oracle 和 fallback；Triton 为可选依赖；一个补丁只换一个算子，签名不变。
