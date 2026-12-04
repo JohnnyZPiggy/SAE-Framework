@@ -57,4 +57,6 @@ Mentor 的交接块交给 Architect，由 Architect 把研究笔记写入 `docs/
 3. 开 PR，由 Architect 按 T1 合并。不用 GitHub Actions，不做 Drive 同步。
 4. 确认每个固定链接都能打开，`sae.yaml` 能正常解析。
 
+从空仓库到定时 agent 全部运行（愿景/路线图、决策日志与状态 Issue、第一天的规则、分阶段启动 agent），使用技能 [`sae-new-project`](../../../skills/sae-new-project/SKILL.md)。
+
 重复执行采用流程只会提出 diff，绝不覆盖已有内容。项目通过明确的升级 PR 更新固定版本，绝不悄悄升级。
