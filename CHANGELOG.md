@@ -7,6 +7,7 @@
 
 - Add [Scheduled agents](workflows/SCHEDULED.md): opt-in 24-hour operation started only by an explicit Scientist decision. Agents cold-start once, run from a ≤ 30-line role card, and do one cheap change check per run (SAE pin + newest Scientist decision). Covers decision-log and live-status Issues, time slots, pace caps, role-card essentials per role, failure modes seen in practice (priority filters, stalls, PowerShell quoting, lost GPU artifacts, permission denials) and platform notes for ChatGPT, Codex, Antigravity/Gemini and Claude.
 - Add the reusable skill [`skills/sae-agent-onboarding`](skills/sae-agent-onboarding/SKILL.md), which writes the cold-start → role card → scheduled-task command for any agent.
+- Add the skill [`skills/sae-new-project`](skills/sae-new-project/SKILL.md): adoption PR, vision/roadmap, decision-log and status Issues, day-one rules and staged agent onboarding for a new project; linked from Start § Adopt.
 - Rule 6 now names this workflow as its only exception. No new roles, production code or spending; downstream pins unchanged.
 
 ## V3.5 — Dual-driven kernel research (2026-12-03)

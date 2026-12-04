@@ -57,4 +57,6 @@ The Mentor's handoff block goes to the Architect, who writes the note into `docs
 3. Open a PR; the Architect merges it as T1. No GitHub Actions, no Drive sync.
 4. Check that each pinned link opens and `sae.yaml` parses.
 
+To go from an empty repo to running scheduled agents (vision/roadmap, decision-log and status Issues, day-one rules, staged agents), use the skill [`sae-new-project`](../skills/sae-new-project/SKILL.md).
+
 Re-running adoption only proposes a diff; it never overwrites. Projects upgrade by an explicit pin-bump PR, never silently.
