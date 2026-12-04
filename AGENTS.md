@@ -23,7 +23,7 @@ Triggers: `推进架构师工作` · `推进导师工作` · `推进工程师工
 3. **Math before formal claims.** New algorithms get a short research note and a Mentor decision before any *formal* correctness or speedup claim. Probes and reference code may start in parallel ([Research](workflows/RESEARCH.md)).
 4. **Reuse first.** Prefer PyTorch native and licensed upstream code over reimplementation; the Architect records the choice in the Issue.
 5. **Compute by default.** For suitable tensor work, prefer an available GPU. The Engineer runs existing Colab entitlements without asking the Scientist; new spending always needs explicit user approval ([Compute](workflows/COMPUTE.md)).
-6. **One bounded cycle per request.** No background schedulers, no unbounded retries, no silent upgrades of a project's pinned SAE commit.
+6. **One bounded cycle per request.** No background schedulers, no unbounded retries, no silent upgrades of a project's pinned SAE commit. The only exception is opt-in [scheduled operation](workflows/SCHEDULED.md), started by an explicit Scientist decision and stoppable by the Scientist at any time.
 
 Original hardware-aware algorithm/kernel research uses [Kernel Research](workflows/KERNEL_RESEARCH.md); routine tensorization and maintenance performance patches keep their existing routes. Read relevant knowledge entries only on demand. No new mandatory stages or routine approvals.
 
@@ -34,4 +34,4 @@ User instruction → project `AGENTS.md` → the project's pinned SAE commit →
 State what actually happened (PASS / FAIL / NOT RUN / BLOCKED, with links), then offer 1–3 next actions, best first. Use clickable choices when the client supports them, otherwise short numbered options. Give no next action when the work is done or blocked on someone else.
 
 ## Map
-[Start](workflows/START.md) · [Tasks](workflows/TASKS.md) · [Research](workflows/RESEARCH.md) · [Compute](workflows/COMPUTE.md) · [Kernel Research](workflows/KERNEL_RESEARCH.md) · [Performance](workflows/PERFORMANCE.md) · [Templates](templates/) · [Compute tools](tools/compute/README.md)
+[Start](workflows/START.md) · [Tasks](workflows/TASKS.md) · [Research](workflows/RESEARCH.md) · [Compute](workflows/COMPUTE.md) · [Kernel Research](workflows/KERNEL_RESEARCH.md) · [Performance](workflows/PERFORMANCE.md) · [Scheduled agents](workflows/SCHEDULED.md) · [Templates](templates/) · [Compute tools](tools/compute/README.md)
