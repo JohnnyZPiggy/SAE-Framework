@@ -3,6 +3,12 @@
 > Language: **English** | [简体中文](i18n/zh-CN/CHANGELOG.md)
 
 
+## V3.5 addendum — Scheduled agents (2026-12-04)
+
+- Add [Scheduled agents](workflows/SCHEDULED.md): opt-in 24-hour operation started only by an explicit Scientist decision. Agents cold-start once, run from a ≤ 30-line role card, and do one cheap change check per run (SAE pin + newest Scientist decision). Covers decision-log and live-status Issues, time slots, pace caps, role-card essentials per role, failure modes seen in practice (priority filters, stalls, PowerShell quoting, lost GPU artifacts, permission denials) and platform notes for ChatGPT, Codex, Antigravity/Gemini and Claude.
+- Add the reusable skill [`skills/sae-agent-onboarding`](skills/sae-agent-onboarding/SKILL.md), which writes the cold-start → role card → scheduled-task command for any agent.
+- Rule 6 now names this workflow as its only exception. No new roles, production code or spending; downstream pins unchanged.
+
 ## V3.5 — Dual-driven kernel research (2026-12-03)
 
 - Add [Kernel Research](workflows/KERNEL_RESEARCH.md): problem/technology-driven matching, KR1–KR14 research questions, hardware-aware reformulation, prototypes, theory and measured evaluation. Research probes may precede stable feature merge; formal claims retain R1–R3 and the evidence rules.

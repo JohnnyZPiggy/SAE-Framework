@@ -53,7 +53,7 @@ The routes share roles and evidence rules; they are not mandatory consecutive ph
 | [AGENTS.md](AGENTS.md) | Constitution every agent reads first |
 | [governance/](governance/) | [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md) · [Standing Authorization](governance/STANDING_AUTHORIZATION.md) (merge scope, security, spending) |
 | [protocols/](protocols/) | One page per role: [Scientist](protocols/SCIENTIST.md) · [Architect](protocols/ARCHITECT.md) · [Mentor](protocols/MENTOR.md) · [Engineer](protocols/ENGINEER.md) |
-| [workflows/](workflows/) | [Start](workflows/START.md) (new session, adoption) · [Tasks](workflows/TASKS.md) (Issues, PRs, review) · [Research](workflows/RESEARCH.md) (math, reuse, learning) · [Compute](workflows/COMPUTE.md) (CPU/GPU runs) · [Kernel research](workflows/KERNEL_RESEARCH.md) (original algorithms/kernels) · [Performance](workflows/PERFORMANCE.md) (Triton patches after `torch.compile`) |
+| [workflows/](workflows/) | [Start](workflows/START.md) (new session, adoption) · [Tasks](workflows/TASKS.md) (Issues, PRs, review) · [Research](workflows/RESEARCH.md) (math, reuse, learning) · [Compute](workflows/COMPUTE.md) (CPU/GPU runs) · [Kernel research](workflows/KERNEL_RESEARCH.md) (original algorithms/kernels) · [Performance](workflows/PERFORMANCE.md) (Triton patches after `torch.compile`) · [Scheduled agents](workflows/SCHEDULED.md) (opt-in 24-hour operation with role cards) |
 | [knowledge/](knowledge/) | Three cross-project research indexes; on-demand reading |
 | [templates/](templates/) | Issue, PR, research note and run summary |
 | [tools/compute/](tools/compute/README.md) | Colab controller: one bounded GPU session, observed device, guaranteed cleanup |
@@ -67,6 +67,6 @@ The routes share roles and evidence rules; they are not mandatory consecutive ph
 
 ## Status
 - **Verified:** Colab controller on real T4, L4, A100 and G4 (RTX PRO 6000) with observed device identity and authenticated-zero cleanup ([#67](https://github.com/JohnnyZPiggy/SAE-Framework/pull/67), [#69](https://github.com/JohnnyZPiggy/SAE-Framework/pull/69), [#73](https://github.com/JohnnyZPiggy/SAE-Framework/pull/73)). First project: [TorchOED](https://github.com/JohnnyZPiggy/TorchOED).
-- **Not implemented:** TPU / PyTorch-XLA runs, automatic project bootstrap, any background scheduler.
+- **Not implemented:** TPU / PyTorch-XLA runs, automatic project bootstrap, any background scheduler beyond opt-in [scheduled agents](workflows/SCHEDULED.md) that run on the agents' own platforms.
 
 [Changelog](CHANGELOG.md) · [MIT License](LICENSE) © 2026 JohnnyZPiggy

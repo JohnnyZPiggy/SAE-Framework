@@ -3,6 +3,12 @@
 > 语言：[English](../../CHANGELOG.md) | **简体中文**
 
 
+## V3.5 补充——定时 agent（2026-12-04）
+
+- 新增[定时 agent](workflows/SCHEDULED.md)：可选的 24 小时运行，只能由 Scientist 明确决定启动。agent 只冷启动一次，按 ≤ 30 行的角色卡运行，每轮只做一次低成本变化检查（SAE 固定版本 + 最新 Scientist 决定）。内容包括决策日志与实时状态 Issue、时间槽、节奏上限、各角色的角色卡要点、实践中遇到的问题（优先级过滤、卡死、PowerShell 转义、GPU 结果丢失、权限被拒）以及 ChatGPT、Codex、Antigravity/Gemini、Claude 的平台说明。
+- 新增可复用技能 [`skills/sae-agent-onboarding`](../../skills/sae-agent-onboarding/SKILL.md)，为任意 agent 生成“冷启动 → 角色卡 → 定时任务”命令。
+- 第 6 条规则把本流程列为唯一例外。不增加角色、生产代码或花费；下游 pin 不变。
+
 ## V3.5——双向驱动算子研发（2026-12-03）
 
 - 新增[算子研发](workflows/KERNEL_RESEARCH.md)：问题/技术双向匹配、KR1–KR14 科研问题、硬件感知重构、原型、理论与实测验证。科研探针可在稳定功能合并前开展；正式结论保留 R1–R3 与证据规则。
