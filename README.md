@@ -1,72 +1,133 @@
+<div align="center">
+
 # SAE Framework
 
-> English (normative) | [简体中文](README.zh-CN.md)
+**Scientist · Architect · Engineer**
 
-**Scientist–Architect–Engineer** is a GitHub-first way for one human and a few AI agents to build mathematical / PyTorch scientific software together. It integrates three goals: **scientific learning** (mathematics, numerics and hardware), **scientific innovation** (hardware-aware algorithms and kernels), and **scientific engineering** (correct, reproducible software at low cost).
+### Discover Mathematics. Design Algorithms. Build Scientific Infrastructure.
 
-**Current version: V3.5.** Its core rule is the [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md): *the smallest change that meets the Definition of Done is the correct change.*
+[![Version](https://img.shields.io/badge/version-V3.5-blue)](CHANGELOG.md) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE) · [English (normative)](README.md) · [简体中文](README.zh-CN.md)
 
-## Roles
+<!-- Team illustration: docs/figures/sae_framework_research_lab.png -->
 
-| Role | Who (default) | Does | Never |
-|---|---|---|---|
-| **Scientist** | you (human) | Sets goals, redirects or stops work | Routine approvals of science, compute or merges |
-| **Architect + Mentor** | Claude | Mathematics, specs, dispatch with a size budget, evidence review, merges | Writes production code it then certifies itself |
-| **Engineer** | Codex (or Claude Code) | Implements, tests, runs CPU/GPU experiments, opens PRs | Approves or merges its own work |
+*Powered by mathematics, GPUs, coffee & motor oil.*
 
-Roles are contracts, not products: any capable agent can fill one. Trigger commands: `推进架构师工作` · `推进导师工作` · `推进工程师工作`.
+[Quick Start](#quick-start) · [Research Workflows](#research-workflows) · [Knowledge Libraries](#knowledge-libraries) · [Documentation](#documentation)
+
+</div>
+
+SAE is a GitHub-first collaborative research and engineering framework that combines human scientific vision with AI-driven mathematical research, hardware-aware algorithm design, GPU kernel development, and reproducible scientific computing.
+
+## Our Mission
+
+| Learn | Innovate | Engineer |
+| --- | --- | --- |
+| **Scientific learning** — mathematics, numerical analysis, PyTorch, and hardware. | **Scientific innovation** — discover structures, reformulate algorithms, and develop kernels. | **Scientific engineering** — build correct, reproducible scientific software with efficient use of resources. |
+
+## Meet the Team
+
+| Role | Focus | Protocol |
+| --- | --- | --- |
+| 🐗 **Scientist** | Set research goals, choose priorities, guide the team. | [Scientist](protocols/SCIENTIST.md) |
+| 🧠 **Architect** | Design the technical roadmap, dispatch bounded Issues, review evidence, and merge eligible work. | [Architect](protocols/ARCHITECT.md) |
+| 📐 **Mentor / Mathematician** | Develop mathematical arguments, study prior art, derive algorithms, and guide research decisions. | [Mentor](protocols/MENTOR.md) |
+| 🤖 **Engineers** | Implement, test, profile, benchmark, and develop CPU/GPU operators. | [Engineer](protocols/ENGINEER.md) |
+
+The Architect and Mentor roles can be combined. Teams can assign any capable AI agent to a role and coordinate multiple Engineers through GitHub Issues and PRs.
+
+![SAE architecture](docs/figures/SAE_Framework_V3.3.en.svg)
+
+[Editable architecture diagram](docs/figures/SAE_Framework_V3.3.en.mmd)
+
+## Research Methodology
+
+**Algebraic Structure-Driven Scientific Infrastructure**
+
+SAE connects scientific problems with advanced AI and HPC computing techniques through mathematical primitives. Study the algebra, identify the computational bottleneck, design a hardware-aware reformulation, and turn the result into reusable scientific operators.
+
+```mermaid
+flowchart TD
+    P["Scientific problems<br/>optimization · statistics · games"] --> M["Mathematical structure<br/>identities · primitives · dataflow"]
+    T["AI and HPC infrastructure<br/>Attention · GEMM · scan · fusion"] --> M
+    M --> R["Hardware-aware reformulation"]
+    R --> K["PyTorch prototype · GPU kernel"]
+    K --> V["Mathematical and experimental evidence"]
+    V --> I["Reusable operators · scientific infrastructure"]
+```
+
+## Research Workflows
+
+| Route | Research and engineering objective |
+| --- | --- |
+| [PyTorch tensorization](workflows/RESEARCH.md) | Transform mathematical algorithms into efficient tensor operations. |
+| [Kernel research](workflows/KERNEL_RESEARCH.md) | Match algebraic structures with AI/HPC techniques, develop original algorithms and kernels, and evaluate them. |
+| [Performance engineering](workflows/PERFORMANCE.md) | Profile stable features, use compilation, and develop targeted performance improvements. |
+
+### How the team works
+
+1. The Architect defines a GitHub Issue with a scientific objective, mathematical contract, Definition of Done, S/M/L budget (50/200/500 lines), required tests, and scope.
+2. Engineers implement the smallest correct change, run required CPU/GPU experiments, and open a PR with one handoff comment.
+3. The Architect reviews scope and evidence, then records `ACCEPTED`, `REQUEST_CHANGES`, or `REQUEST_SIMPLIFY` and merges eligible work under [Standing Authorization](governance/STANDING_AUTHORIZATION.md).
 
 ```mermaid
 flowchart LR
-    S["Scientist<br/>goals · stop"] -->|goal| A["Architect + Mentor<br/>math · Issue with budget · review · merge"]
-    A -->|Issue: Definition of Done,<br/>S/M/L budget, required tests,<br/>Not required| E["Engineer<br/>smallest correct change"]
-    E -->|PR + one handoff comment| A
-    E --> C["Local CPU / Colab GPU<br/>one session · cleanup confirmed"]
-    A -.->|ACCEPTED / REQUEST_CHANGES /<br/>REQUEST_SIMPLIFY| E
+    S["Scientist"] --> A["Architect"]
+    A <--> M["Mentor"]
+    A -->|Issue| E["Engineers"]
+    E -->|PR and evidence| A
+    E --> C["Local CPU / Colab GPU"]
+    A -->|Review and merge| G["GitHub"]
 ```
 
-![SAE architecture (English)](docs/figures/SAE_Framework_V3.3.en.svg)
+## Knowledge Libraries
 
-The card diagram shows the role layout; its agent names (e.g. GPT) are examples only, and any capable agent can fill a role. Editable source: [.mmd](docs/figures/SAE_Framework_V3.3.en.mmd).
+Four shared research libraries connect mathematical ideas, computational techniques, and implementation references. Agents consult relevant entries on demand.
 
-## How work flows
-1. **Architect** writes one Issue: goal, math contract, Definition of Done, size budget (S ≤ 50 / M ≤ 200 / L ≤ 500 lines), required tests, *Not required* list.
-2. **Engineer** makes the smallest correct change, runs the required tests (and GPU runs if asked), opens one PR with one handoff comment.
-3. **Architect** reviews size first, then correctness. The outcome is `ACCEPTED`, `REQUEST_CHANGES` or `REQUEST_SIMPLIFY`. Eligible PRs are merged under [Standing Authorization](governance/STANDING_AUTHORIZATION.md).
+| Library | Explore |
+| --- | --- |
+| 📚 [Mathematical Algorithms](knowledge/MATHEMATICAL_ALGORITHMS.md) | Optimization, optimal design, transport, games, fixed-point methods, and numerical solvers. |
+| ∑ [Mathematical Primitives](knowledge/MATHEMATICAL_PRIMITIVES.md) | Matrix identities, reductions, scans, low-rank updates, and matrix-free operators. |
+| ⚡ [Computational Technologies](knowledge/COMPUTATIONAL_TECHNOLOGIES.md) | Tiling, fusion, memory traffic, mixed precision, sparsity, and parallelism. |
+| 💻 [Kernel Implementations](knowledge/KERNEL_IMPLEMENTATIONS.md) | Source code, tutorials, AI infrastructure, HPC libraries, and profiling tools. |
 
-GitHub Issues and PRs are the only shared record. No GitHub Actions; compute runs on the Engineer's machine and existing Colab entitlements.
+## SAE in Action
 
-## Three complementary routes
+**[TorchOED](https://github.com/JohnnyZPiggy/TorchOED)** — the first SAE research project, exploring PyTorch-based optimal experimental design and hardware-aware scientific computing.
 
-| Route | Purpose |
-|---|---|
-| [PyTorch tensorization](workflows/RESEARCH.md) | Mathematical structure → equivalent tensors → correct implementation |
-| [Kernel research](workflows/KERNEL_RESEARCH.md) | Problem/technology-driven discovery → matching → reformulation → custom kernels → evidence |
-| [Performance patch](workflows/PERFORMANCE.md) | Stable feature → profile → compile → small kernel patch |
+**GPU computing:** the Colab controller has been verified on T4, L4, A100, and G4 (RTX PRO 6000), with observed device identity and authenticated-zero cleanup. See [#67](https://github.com/JohnnyZPiggy/SAE-Framework/pull/67), [#69](https://github.com/JohnnyZPiggy/SAE-Framework/pull/69), and [#73](https://github.com/JohnnyZPiggy/SAE-Framework/pull/73).
 
-The routes share roles and evidence rules; they are not mandatory consecutive phases. Three cross-project indexes support research: [mathematical algorithms](knowledge/MATHEMATICAL_ALGORITHMS.md), [computational technologies](knowledge/COMPUTATIONAL_TECHNOLOGIES.md), and [mathematical primitives](knowledge/MATHEMATICAL_PRIMITIVES.md). Read only relevant entries.
+## Core Philosophy
 
-## Repository map
+- **Simplicity first:** the smallest change that meets the Definition of Done is the correct change.
+- **Reuse first:** build on established mathematical and computational tools.
+- **Mathematical rigor:** ground formal claims in proofs, numerical oracles, and reproducible evidence.
+- **GitHub as the shared record:** coordinate research through Issues, PRs, and exact commits.
+- **Efficient computing:** use local CPU/GPU resources and existing Colab entitlements with bounded sessions.
 
-| Path | What it is |
-|---|---|
-| [AGENTS.md](AGENTS.md) | Constitution every agent reads first |
-| [governance/](governance/) | [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md) · [Standing Authorization](governance/STANDING_AUTHORIZATION.md) (merge scope, security, spending) |
-| [protocols/](protocols/) | One page per role: [Scientist](protocols/SCIENTIST.md) · [Architect](protocols/ARCHITECT.md) · [Mentor](protocols/MENTOR.md) · [Engineer](protocols/ENGINEER.md) |
-| [workflows/](workflows/) | [Start](workflows/START.md) (new session, adoption) · [Tasks](workflows/TASKS.md) (Issues, PRs, review) · [Research](workflows/RESEARCH.md) (math, reuse, learning) · [Compute](workflows/COMPUTE.md) (CPU/GPU runs) · [Kernel research](workflows/KERNEL_RESEARCH.md) (original algorithms/kernels) · [Performance](workflows/PERFORMANCE.md) (Triton patches after `torch.compile`) · [Scheduled agents](workflows/SCHEDULED.md) (opt-in 24-hour operation with role cards) |
-| [knowledge/](knowledge/) | Three cross-project research indexes; on-demand reading |
-| [templates/](templates/) | Issue, PR, research note and run summary |
-| [tools/compute/](tools/compute/README.md) | Colab controller: one bounded GPU session, observed device, guaranteed cleanup |
-| [docs/figures/](docs/figures/) | Architecture diagrams (SVG + Mermaid source) |
-| [examples/](examples/) | Project `AGENTS.md`, `sae.yaml`, `.sae/README.md` and a compute adapter |
+Explore the [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md) and [Agent Constitution](AGENTS.md) for the complete operating rules.
 
-## Start
-- **New session:** see [Start](workflows/START.md). It has copy-ready prompts for the Architect and Engineer windows.
-- **New project:** copy the files in [examples/project](examples/project/), pin an exact SAE commit SHA, and open a PR ([Start § Adopt](workflows/START.md#adopt-sae-in-a-project)).
-- **Existing projects** keep their pinned SAE commit until they bump it explicitly.
+## Quick Start
 
-## Status
-- **Verified:** Colab controller on real T4, L4, A100 and G4 (RTX PRO 6000) with observed device identity and authenticated-zero cleanup ([#67](https://github.com/JohnnyZPiggy/SAE-Framework/pull/67), [#69](https://github.com/JohnnyZPiggy/SAE-Framework/pull/69), [#73](https://github.com/JohnnyZPiggy/SAE-Framework/pull/73)). First project: [TorchOED](https://github.com/JohnnyZPiggy/TorchOED).
-- **Not implemented:** TPU / PyTorch-XLA runs, automatic project bootstrap, any background scheduler beyond opt-in [scheduled agents](workflows/SCHEDULED.md) that run on the agents' own platforms.
+1. Read [AGENTS.md](AGENTS.md), then the relevant role protocol.
+2. For a new session, use the copy-ready prompts in [Start](workflows/START.md). For a new project, copy [examples/project](examples/project/), pin an exact SAE commit, and open a PR.
+3. Select a research workflow and begin with a bounded GitHub Issue. Existing projects retain their selected SAE commit until an explicit upgrade.
+
+Trigger commands: `推进架构师工作` · `推进导师工作` · `推进工程师工作`.
+
+## Documentation
+
+| Area | Entry points |
+| --- | --- |
+| Constitution & governance | [AGENTS.md](AGENTS.md) · [Simplicity Contract](governance/SIMPLICITY_CONTRACT.md) · [Standing Authorization](governance/STANDING_AUTHORIZATION.md) |
+| Role protocols | [Scientist](protocols/SCIENTIST.md) · [Architect](protocols/ARCHITECT.md) · [Mentor](protocols/MENTOR.md) · [Engineer](protocols/ENGINEER.md) |
+| Workflows | [Start](workflows/START.md) · [Tasks](workflows/TASKS.md) · [Research](workflows/RESEARCH.md) · [Kernel Research](workflows/KERNEL_RESEARCH.md) · [Performance](workflows/PERFORMANCE.md) · [Compute](workflows/COMPUTE.md) · [Scheduled Agents](workflows/SCHEDULED.md) |
+| Research libraries | [Knowledge](knowledge/) |
+| Resources | [Templates](templates/) · [Compute tools](tools/compute/README.md) · [Examples](examples/) · [Architecture diagrams](docs/figures/) |
+
+<div align="center">
+
+**Learn deeply. Innovate boldly. Engineer elegantly.**
 
 [Changelog](CHANGELOG.md) · [MIT License](LICENSE) © 2026 JohnnyZPiggy
+
+</div>
