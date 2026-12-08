@@ -102,3 +102,24 @@
 4. 可复用发现补回本索引或三大知识库；项目专属实验留在项目。禁止为扩充索引单独生成周期任务或冷启动全量阅读。
 
 见[算子研发](../workflows/KERNEL_RESEARCH.md)与[简洁契约](../governance/SIMPLICITY_CONTRACT.md)。
+
+## 补充 AI/HPC 与优化实现资源
+
+来源入口检索于 2026-12-08；作为按需阅读索引。
+
+| 资源 | 研究重点 |
+| --- | --- |
+| [Flash Linear Attention](https://github.com/fla-org/flash-linear-attention) | 分块状态更新、线性注意力、递推 kernel 与反向传播。 |
+| [SGLang attention backends](https://github.com/sgl-project/sglang/blob/main/docs/docs/advanced_features/attention_backend.mdx) | 按工作负载、布局及硬件调度后端；追踪相关实现。 |
+| [MathDx samples](https://github.com/NVIDIA/CUDALibrarySamples/tree/main/MathDx) | cuBLASDx、cuSolverDx、cuFFTDx 与 cuRANDDx 设备端组合。 |
+| [NVIDIA MatX](https://github.com/NVIDIA/MatX) | 表达式式 GPU 数值操作、张量变换与 JIT 执行。 |
+| [CUDA-X](https://developer.nvidia.com/cuda/cuda-x-libraries) | cuBLAS、cuSOLVER、cuSPARSE、cuDSS、cuTENSOR、cuFFT 及 AmgX 官方入口。 |
+| [ROCm libraries](https://rocm.docs.amd.com/en/latest/components/core.html) / [rocPRIM](https://github.com/ROCm/rocPRIM) | AMD 对应参考：可组合 kernel、scan/reduce 与厂商数学库。 |
+| [Kokkos Batched](https://kokkos.org/kokkos-kernels/docs/API/batched-index.html) | 可移植分层稠密及稀疏批量算子。 |
+| [NVIDIA Warp](https://github.com/NVIDIA/warp) | Python GPU kernel、仿真算子与可微编程。 |
+| [libCEED](https://github.com/CEED/libCEED) | 矩阵自由张量积算子与 CUDA/HIP 后端。 |
+| [Merge SpMV source](https://github.com/dumerrill/merge-spmv) | CSR 负载均衡与分段累加。 |
+| [cuPDLP-C](https://github.com/COPT-Public/cuPDLP-C) / [cuPDLPx](https://github.com/MIT-Lu-Lab/cuPDLPx) | GPU LP 迭代、稀疏算子作用、重启与残差计算。 |
+| [OSQP backends](https://github.com/osqp/osqp/blob/master/docs/backends/index.rst) | 凸 QP CUDA 后端及求解器拆解。 |
+| [MadNLP GPU tutorial](https://github.com/madsuite-org/MadNLP.jl/blob/master/docs/src/tutorials/gpu.md) / [ExaModels](https://github.com/madsuite-org/ExaModels.jl) | GPU 非线性优化、并行导数与 KKT 求解器集成。 |
+| [OTT-JAX](https://github.com/ott-jax/ott) | JAX OT 几何、求解迭代及可微 OT 参考。 |

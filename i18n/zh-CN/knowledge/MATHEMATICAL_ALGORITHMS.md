@@ -18,3 +18,21 @@
 | 鲁棒优化 | 情景极值、遗憾、嵌套子问题 | 批量求解、归约、筛选；不确定集语义 |
 
 最强实现与未验证空白须针对具体研究查证。[TorchOED](https://github.com/JohnnyZPiggy/TorchOED) 是项目参考，不是通用性能基线。
+
+## 补充算法族与参考资料
+
+来源入口检索于 2026-12-08；作为按需阅读索引。
+
+| 算法族 / 来源 | 结构与研究方向 |
+| --- | --- |
+| [cuPDLP-C](https://github.com/COPT-Public/cuPDLP-C) / [cuPDLPx](https://github.com/MIT-Lu-Lab/cuPDLPx) | 线性规划原始—对偶一阶迭代；稀疏 A/Aᵀ 作用、投影、残差归约与重启。 |
+| [OSQP](https://github.com/osqp/osqp/blob/master/docs/backends/index.rst) | 算子分裂凸二次规划；重复线性求解、投影与残差；对照 CUDA 后端。 |
+| [MadNLP](https://github.com/madsuite-org/MadNLP.jl/blob/master/docs/src/tutorials/gpu.md) / [ExaModels](https://github.com/madsuite-org/ExaModels.jl) | 非线性规划；稀疏导数、结构化 KKT 求解与并行模型求值。 |
+| [OTT-JAX](https://github.com/ott-jax/ott) | 可微最优传输；研究隐式几何、Sinkhorn、低秩形式与微分。 |
+| [Halko–Martinsson–Tropp](https://doi.org/10.1137/090771806) | 随机低秩近似；草图 Y=AΩ、正交化及小规模 SVD；选择过采样与误差要求。 |
+| [Hutch++](https://arxiv.org/abs/2010.09649) | 基于矩阵向量积与低秩降方差的随机迹估计；适用于迹准则与隐式逆。 |
+| [Ginkgo](https://github.com/ginkgo-project/ginkgo) | Krylov 迭代求解器及预条件；研究 SpMV、内积、残差停止与条件数。 |
+| [libCEED](https://github.com/CEED/libCEED) | 矩阵自由有限元算子；张量积基、局部求积与 gather/scatter。 |
+| [Merge-based SpMV](https://mgarland.org/papers/2016/spmv/) | 稀疏矩阵向量积；利用非零元与行边界平衡工作量。 |
+| [CSR5](https://arxiv.org/abs/1503.05032) | 分块稀疏格式；分段归约与格式转换成本的摊销。 |
+| [GPU SpMM](https://arxiv.org/abs/1803.08601) | 稀疏—稠密乘法；利用稠密特征维度与负载均衡。 |
