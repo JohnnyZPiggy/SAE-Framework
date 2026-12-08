@@ -20,3 +20,20 @@
 见[原语](MATHEMATICAL_PRIMITIVES.md)与[算法](MATHEMATICAL_ALGORITHMS.md)。FlashSinkhorn 是 Attention 式 IO-aware 计算迁移到 Sinkhorn 的文献案例；GPU-BDRS 共享流式归约思想，不必然存在直接引用谱系。优先原始来源及上游源码。
 
 按原语查具体源码、可运行教程及工具：[Kernel 实现知识库](KERNEL_IMPLEMENTATIONS.md)（按需阅读，不增加科研关口）。
+
+## 补充硬件感知技术
+
+来源入口检索于 2026-12-08；作为按需阅读索引。
+
+| 技术 / 来源 | 机制与目标 |
+| --- | --- |
+| [MathDx](https://github.com/NVIDIA/CUDALibrarySamples/tree/main/MathDx) | 在 kernel 内调用设备端 BLAS、FFT 与分解；融合小型求解与邻近操作，关注支持规模和资源。 |
+| [Kokkos Batched](https://kokkos.org/kokkos-kernels/docs/API/batched-index.html) | 分层并行及可组合批量稠密/稀疏 kernel；利用操作间局部性。 |
+| [Merge-path SpMV](https://mgarland.org/papers/2016/spmv/) / [CSR5](https://arxiv.org/abs/1503.05032) | 按非零元均衡不规则稀疏工作；研究分段归约与格式开销。 |
+| [GPU SpMM](https://arxiv.org/abs/1803.08601) | 结合稀疏负载均衡与稠密操作数的合并访存。 |
+| [Flash Linear Attention](https://github.com/fla-org/flash-linear-attention) | 分块递推与状态传递；在数学允许时利用结合律或因子化更新。 |
+| [libCEED](https://github.com/CEED/libCEED) | 部分装配与矩阵自由算子求值；局部基收缩及存储节省。 |
+| [ExaModels](https://github.com/madsuite-org/ExaModels.jl) | SIMD 风格重复模型结构及稀疏导数计算；并行同构项。 |
+| [ROCm math/compute libraries](https://rocm.docs.amd.com/en/latest/components/core.html) | AMD 原语、BLAS、稀疏代数、FFT 及可组合 kernel；比较布局、wavefront 和精度。 |
+| [Randomized low-rank methods](https://doi.org/10.1137/090771806) | 通过批量草图减少计算和数据遍历；控制近似误差及正交化成本。 |
+| [CUDA-X libraries](https://developer.nvidia.com/cuda/cuda-x-libraries) | 厂商数学库和稀疏/直接求解路径；自定义 kernel 前比较原生库调度。 |

@@ -102,3 +102,24 @@ A searchable implementation index, not a task queue, dependency list or performa
 4. Propose reusable findings to this index or the three knowledge indexes; project-specific experiments stay in the project. No separate periodic collection tasks or full cold-start reading.
 
 See [Kernel Research](../workflows/KERNEL_RESEARCH.md) and the [Simplicity Contract](../governance/SIMPLICITY_CONTRACT.md).
+
+## Additional AI/HPC and optimization implementation references
+
+Source entry points located 2026-12-08; use as an on-demand reading index.
+
+| Resource | What to inspect |
+| --- | --- |
+| [Flash Linear Attention](https://github.com/fla-org/flash-linear-attention) | Chunkwise state updates, linear attention, recurrence kernels and backward paths. |
+| [SGLang attention backends](https://github.com/sgl-project/sglang/blob/main/docs/docs/advanced_features/attention_backend.mdx) | Backend dispatch by workload, layout and hardware; follow relevant implementations. |
+| [MathDx samples](https://github.com/NVIDIA/CUDALibrarySamples/tree/main/MathDx) | cuBLASDx, cuSolverDx, cuFFTDx and cuRANDDx device-side composition. |
+| [NVIDIA MatX](https://github.com/NVIDIA/MatX) | Expression-based numerical GPU operations, tensor transforms and JIT execution. |
+| [CUDA-X](https://developer.nvidia.com/cuda/cuda-x-libraries) | Direct entry points to cuBLAS, cuSOLVER, cuSPARSE, cuDSS, cuTENSOR, cuFFT and AmgX. |
+| [ROCm libraries](https://rocm.docs.amd.com/en/latest/components/core.html) / [rocPRIM](https://github.com/ROCm/rocPRIM) | AMD counterpart references: composable kernels, scan/reduce and vendor math libraries. |
+| [Kokkos Batched](https://kokkos.org/kokkos-kernels/docs/API/batched-index.html) | Portable hierarchical dense and sparse batched operators. |
+| [NVIDIA Warp](https://github.com/NVIDIA/warp) | Python-to-GPU kernels, simulation operators and differentiable programming. |
+| [libCEED](https://github.com/CEED/libCEED) | Matrix-free tensor-product operators and CUDA/HIP backends. |
+| [Merge SpMV source](https://github.com/dumerrill/merge-spmv) | CSR load balancing and segmented accumulation. |
+| [cuPDLP-C](https://github.com/COPT-Public/cuPDLP-C) / [cuPDLPx](https://github.com/MIT-Lu-Lab/cuPDLPx) | GPU LP iterations, sparse operator application, restart and residual computation. |
+| [OSQP backends](https://github.com/osqp/osqp/blob/master/docs/backends/index.rst) | CUDA backend and solver decomposition for convex QP. |
+| [MadNLP GPU tutorial](https://github.com/madsuite-org/MadNLP.jl/blob/master/docs/src/tutorials/gpu.md) / [ExaModels](https://github.com/madsuite-org/ExaModels.jl) | GPU nonlinear optimization, parallel derivatives and KKT solver integration. |
+| [OTT-JAX](https://github.com/ott-jax/ott) | JAX OT geometry, solver loops and differentiable OT references. |
